@@ -1,11 +1,12 @@
 # 🌱 Early projects: where it started
 
-These are some of the first programs I wrote while learning to code, kept as they were. I leave them public on purpose:
-they are the starting point of a path you can follow on [my profile](https://github.com/matheusStark25).
+These are some of the first programs I wrote, between 2021 and 2024. I was learning from video lessons and had just moved
+from theory to practice, so they follow the exercises of the time. I keep them public and unchanged on purpose: they are
+the starting point of a path you can follow on [my profile](https://github.com/matheusStark25).
 
 | Project | Language | What it does |
 |---|---|---|
-| [Calculator](javascript/calculadora) | JavaScript, HTML, CSS | A calculator built in class |
+| [Calculator](javascript/calculadora) | JavaScript, HTML, CSS | A calculator built following a lesson |
 | [Cash flow](javascript/fluxo-de-caixa) | JavaScript, HTML, CSS | Adds up the units and prices of goods and shows the totals |
 | [Cash flow](python/fluxo-de-caixa/fluxo_de_caixa.py) | Python | Gross profit from units and prices, in the terminal |
 | [Vacation pay](python/ferias/ferias.py) | Python | Brazilian vacation pay: regular, overdue and proportional |
